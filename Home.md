@@ -13,10 +13,10 @@ I can provide API keys for testing purposes of both the standard and premium (fo
 Longer term users will need their own APIKey and APISecretKey (Consumer API keys)
 For the Free standard API you can register here as a developer: 
 https://developer.twitter.com/en/apply-for-access
-- you first need a tiwtter account to login.
-Getting a premium account is a little more lengthy and costly but a Sandbox is availble free. Applications will be reviewed by Twitter this can take a few days.
+- you first need a twitter account to login.
+Getting a premium account is a little more lengthy and costly but a Sandbox is available free. Applications will be reviewed by Twitter this can take a few days.
 
-The Twitter documentation is quite frustring as the Standard and Premium search differ significantly !
+The Twitter documentation is quite frustrating as the Standard and Premium search differ significantly !
 This is the start point https://developer.twitter.com/en/docs/tweets/search/overview
 
-As mentioned above for now the toolkit depends on users being familar with formatting queries longer term we could BHoM wrap this into something simpler if that seems the best course of action.
+As mentioned above for now the toolkit depends on users being familiar with formatting queries longer term we could BHoM wrap this into something simpler if that seems the best course of action.
