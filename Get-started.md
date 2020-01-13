@@ -8,12 +8,14 @@ Query twitter using standard and premium API
 - Currently set up to provide search only functionality although could be extended to allow posting tweets and control of a user account.
 - There a a few differences in formatting queries and available parameters between standard and premium which for now I'm relying on any user checking the twitter documentation.
 - It requires setting up a developer account with Twitter which is a bit of a overhead but you need  to an APIKey and APISecretKey to do any searching.
-- I can provide API keys for testing purposes of both the standard and premium (for which I have a subscription (paid by Buro Happold)).
+- I can provide API keys for initial testing purposes of both the standard.
 
 Longer term users will need their own APIKey and APISecretKey (Consumer API keys)
+
 For the Free standard API you can register here as a developer: 
 https://developer.twitter.com/en/apply-for-access
-- you first need a twitter account to login.
+You first need a twitter account to login.
+
 Getting a premium account is a little more lengthy and costly but a Sandbox is available free. Applications will be reviewed by Twitter this can take a few days.
 
 The Twitter documentation is quite frustrating as the Standard and Premium search differ significantly! See the images below of an equivalent set of parameters in standard and premium.
